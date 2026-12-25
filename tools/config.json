@@ -1,0 +1,33 @@
+{
+ "n": 4154,
+ "name": "Vaccination & Deworming Guide",
+ "function": "Interactive guide to vaccination & deworming with educational guidance, myths vs facts and FAQs",
+ "palette": "#7ee787",
+ "layout": "tower",
+ "port": 41540,
+ "defaults": [
+  12.0,
+  7.0,
+  1.0,
+  8.0
+ ],
+ "result": [
+  5.0,
+  0.62,
+  12.0,
+  58.33
+ ],
+ "inputs": [
+  "Guide topics",
+  "Topics read",
+  "Topics per week",
+  "Weeks of reading"
+ ],
+ "outputs": [
+  "Topics remaining",
+  "Needed per week",
+  "Projected topics read",
+  "Read so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M30 90 L78 42\" stroke=\"#7ee787\" stroke-width=\"9\" stroke-linecap=\"round\"/><rect x=\"66\" y=\"18\" width=\"34\" height=\"20\" rx=\"6\" transform=\"rotate(45 83 28)\" fill=\"#7ee787\"/><circle cx=\"34\" cy=\"86\" r=\"10\" fill=\"#7ee787\"/></svg>"
+}
